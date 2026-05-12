@@ -156,11 +156,18 @@ export function setupTaskTools(server: McpServer): void {
       time_estimate: z.number().optional().describe('The new time estimate for the task (in milliseconds)'),
       start_date: z.number().optional().describe('The new start date of the task (Unix timestamp)'),
       start_date_time: z.boolean().optional().describe('Whether the start date includes a time'),
-      notify_all: z.boolean().optional().describe('Whether to notify all assignees')
+      notify_all: z.boolean().optional().describe('Whether to notify all assignees'),
+      manual_time: z.number().min(0).max(864000000).optional().describe('Manual time to track (in milliseconds, max 10 days)')
     },
     async ({ task_id, ...taskParams }) => {
       try {
-        const result = await tasksClient.updateTask(task_id, taskParams as UpdateTaskParams);
+        const { manual_time, ...updateParams } = taskParams;
+        const result = await tasksClient.updateTask(task_id, updateParams as UpdateTaskParams);
+        
+        if (manual_time !== undefined && manual_time > 0) {
+          await tasksClient.createTimeEntry(task_id, manual_time);
+        }
+        
         return {
           content: [{ type: 'text', text: JSON.stringify(result, null, 2) }]
         };

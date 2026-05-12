@@ -84,6 +84,7 @@ export interface UpdateTaskParams {
   start_date_time?: boolean;
   notify_all?: boolean;
   parent?: string;
+  manual_time?: number;
   custom_fields?: Array<{
     id: string;
     value: any;
@@ -167,6 +168,27 @@ export class TasksClient {
    */
   async deleteTask(taskId: string): Promise<{ success: boolean }> {
     return this.client.delete(`/task/${taskId}`);
+  }
+
+  /**
+   * Create a time entry for a task
+   * @param taskId The ID of the task to create the time entry for
+   * @param durationMs The duration of the time entry in milliseconds
+   * @param teamId The ID of the team (workspace) to create the time entry in
+   * @returns The created time entry
+   */
+  async createTimeEntry(taskId: string, durationMs: number): Promise<any> {
+    // In this MCP server implementation, we'll try to find the team ID
+    // or use a default one if available in config. For now, we'll use a placeholder
+    // logic or expect it to be handled via a tool that knows the workspace.
+    const workspaces: any = await this.client.get('/team');
+    const teamId = workspaces.teams[0].id;
+
+    return this.client.post(`/team/${teamId}/time_entries`, {
+      duration: durationMs,
+      start: Date.now() - durationMs,
+      tid: taskId
+    });
   }
 
   /**
