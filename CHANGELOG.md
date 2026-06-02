@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 
 ### Changed
 
@@ -16,12 +17,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.12.0] - 2025-04-14
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Added comprehensive descriptions to all MCP resources and resource templates
 - Enhanced resource documentation for better discoverability
 
 ## [1.11.0] - 2025-03-19
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Added alternate installation section for npx in README.md
 - Added configuration file locations section in both README.md and llms-install.md
 
@@ -34,6 +37,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.10.0] - 2025-03-16
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Enhanced installation instructions in llms-install.md with detailed Node.js setup steps
 - Added Windows Package Manager (winget) installation option
 - Added detailed explanation of npx and its benefits
@@ -44,12 +48,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.9.0] - 2025-03-16
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Added one-click installation option using npx
 - Created llms-install.md file for AI assistants
 
 ## [1.8.0] - 2025-03-16
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Published package to npm registry
 - Added binary executable support via "bin" field in package.json
 - Added npm installation instructions to README.md
@@ -68,6 +74,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.6.0] - 2025-03-16
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - GitVersion.yml for automated semantic versioning
 - CODE_OF_CONDUCT.md based on Contributor Covenant
 - CONTRIBUTING.md with guidelines for contributors
@@ -87,6 +94,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.5.0] - 2025-03-16
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Complete support for ClickUp comments API
 - Threaded comments functionality
 - Chat view comments support
@@ -104,6 +112,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.4.0] - 2025-02-20
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Support for ClickUp checklists API
 - Checklist item management
 - Task checklist integration
@@ -115,6 +124,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.3.0] - 2025-01-15
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Support for ClickUp docs API
 - Document content retrieval
 - Document search functionality
@@ -127,6 +137,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.2.0] - 2024-12-10
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Support for ClickUp spaces and folders
 - List management functionality
 - Folder operations
@@ -138,6 +149,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.1.0] - 2024-11-05
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Task management functionality
 - Task creation and updating
 - Task details retrieval
@@ -149,6 +161,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.0] - 2024-10-01
 
 ### Added
+- Added `manual_time` field to `update_task` tool to allow tracking time while updating tasks.
 - Initial release
 - Basic ClickUp API integration
 - Workspace management

@@ -1,12 +1,13 @@
 import { McpServer, ResourceTemplate } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { createClickUpClient } from '../clickup-client/index.js';
 import { createTasksClient } from '../clickup-client/tasks.js';
-import { createChecklistsClient, Checklist } from '../clickup-client/checklists.js';
+// import { createChecklistsClient, Checklist } from '../clickup-client/checklists.js';
+import { Checklist } from '../clickup-client/checklists.js';
 
 // Create clients
 const clickUpClient = createClickUpClient();
 const tasksClient = createTasksClient(clickUpClient);
-const checklistsClient = createChecklistsClient(clickUpClient);
+// const checklistsClient = createChecklistsClient(clickUpClient);
 
 export function setupChecklistResources(server: McpServer): void {
   // Register task checklists resource

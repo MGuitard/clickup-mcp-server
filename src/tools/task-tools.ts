@@ -154,10 +154,10 @@ export function setupTaskTools(server: McpServer): void {
       due_date: z.number().optional().describe('The new due date of the task (Unix timestamp)'),
       due_date_time: z.boolean().optional().describe('Whether the due date includes a time'),
       time_estimate: z.number().optional().describe('The new time estimate for the task (in milliseconds)'),
+      manual_time: z.number().min(0).max(864000000).optional().describe('Manual time to track (in milliseconds, max 10 days)'),
       start_date: z.number().optional().describe('The new start date of the task (Unix timestamp)'),
       start_date_time: z.boolean().optional().describe('Whether the start date includes a time'),
       notify_all: z.boolean().optional().describe('Whether to notify all assignees'),
-      manual_time: z.number().min(0).max(864000000).optional().describe('Manual time to track (in milliseconds, max 10 days)')
     },
     async ({ task_id, ...taskParams }) => {
       try {
